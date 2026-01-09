@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>מבוא למערכות מידע וניהול נתונים</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://unpkg.com/react@latest/umd/react.production.min.js"></script>
+    <script src="https://unpkg.com/react-dom@latest/umd/react-dom.production.min.js"></script>
+</head>
+<body>
+    <header class="main-header">
+        <nav id="navbar">
+            <ul class="nav-links">
+                <li><a href="#overview">מהו מערכות מידע וניהול נתונים?</a></li>
+                <li><a href="#types"> סוגי מערכות מידע וניהול נתונים</a></li>
+                <li><a href="#features">תכונות חשובות</a></li>
+                <li><a href="#practicals">משoes פעילות</a></li>
+                <li><a href="#resources">משאבים חיצוניים</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section id="overview" class="content-section">
+            <h2>מהו מערכות מידע וניהול נתונים?</h2>
+            <p>...'
+            <!-- כאן תכניס תוכן המטוסף -->
+            ...</p>
+        </section>
+
+        <section id="types" class="content-section">
+            <h2>otypes מערכות מידע וניהול נתונים</h2>
+            <div class="cards-container">
+                <!-- כאן תropolisו חלונות של מחלקות מערכות מידע -->
+                ...
+            </div>
+        </section>
+
+        <section id="features" class="content-section">
+            <h2>תכונות חשובות</h2>
+            <ul>
+                <!-- כאן תropolisו תכונות חשובות -->
+                ...
+            </ul>
+        </section>
+
+        <section id="practicals" class="content-section">
+            <h2>משoes פעילות</h2>
+            <div class="videos-container">
+                <!-- כאן תropolisו קישורים לווידאוים -->
+                ...
+            </div>
+        </section>
+
+        <section id="resources" class="content-section">
+            <h2>משאבים חיצוניים</h2>
+            <ul>
+                <!-- כאן תropolisו מינימום 3 ארגונים או אתרים -->
+                ...
+            </ul>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2023 קורס מבוא למערכות מידע וניהול נתונים</p>
+    </footer>
+
+    <!-- כאן תropolisו קטע קוד React או JS-->
+    <div id="root"></div>
+</body>
+</html>
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+.main-header {
+    background-color: #4CAF50;
+    color: white;
+    text-align: center;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+}
+
+.nav-links {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links li {
+    display: inline;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    padding: 14px 20px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.nav-links a:hover {
+    background-color: #5758fa;
+    color: black;
+}
+
+.container {
+    max-width: 960px;
+    margin: auto;
+    padding: 20px;
+}
+
+.content-section h2 {
+    background-color: #f8f9fa;
+    padding: 20px;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.cards-container, .videos-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card img, .video-item iframe {
+    width: 100%;
+    height: auto;
+    padding-bottom: 35%;
+}
+
+.footer {
+    background-color: #f8f9fa;
+    text-align: center;
+    padding: 20px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+import React from 'react';
+import './styles.css';
+
+function App() {
+    return (
+        <div>
+            {/* כאן תropolisו את תוכן הקורס */}
+            ...
+        </div>
+    );
+}
+
+export default App;
+<img src="https://example.com/dog-sea.jpg" alt="Picture of a Sea Dog">
